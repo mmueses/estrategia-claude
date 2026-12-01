@@ -1,14 +1,26 @@
 {
- "generado": "2026-11-28 14:09 UTC",
+ "generado": "2026-12-01 10:13 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-11-27",
-  "valor": 7297.49
+  "fecha": "2026-11-30",
+  "valor": 7344.73
  },
  "tramos": [
   {
    "tramo": "A",
    "regla": "Último día con bolsa abierta de cada mes",
    "ultima_revision": {
+    "fecha": "2026-11-30",
+    "cierre": 7344.73,
+    "media": 7344.8,
+    "distancia_pct": -0.0,
+    "tendencia": "Bajista",
+    "destino": "MONETARIO",
+    "bonos_12m_pct": 0.43,
+    "monetario_12m_pct": 2.3,
+    "fecha_orden": "2026-12-01",
+    "aplazada_desde": null
+   },
+   "revision_anterior": {
     "fecha": "2026-10-30",
     "cierre": 7580.07,
     "media": 7304.23,
@@ -20,30 +32,30 @@
     "fecha_orden": "2026-11-02",
     "aplazada_desde": null
    },
-   "revision_anterior": {
-    "fecha": "2026-09-30",
-    "cierre": 7651.54,
-    "media": 7230.78,
-    "distancia_pct": 5.82,
-    "tendencia": "Alcista",
-    "destino": "SP",
-    "bonos_12m_pct": -0.12,
-    "monetario_12m_pct": 2.2,
-    "fecha_orden": "2026-10-01",
-    "aplazada_desde": null
-   },
-   "destino": "SP",
-   "destino_texto": "Fondo S&P 500",
-   "cambio": false,
-   "fecha_orden": "2026-11-02",
-   "revision_hoy": false,
-   "proxima_revision": "2026-11-30",
+   "destino": "MONETARIO",
+   "destino_texto": "Fondo monetario",
+   "cambio": true,
+   "fecha_orden": "2026-12-01",
+   "revision_hoy": true,
+   "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7297.49,
-    "media": 7340.08,
-    "distancia_pct": -0.58
+    "cierre": 7344.73,
+    "media": 7344.8,
+    "distancia_pct": -0.0
    },
    "historial": [
+    {
+     "fecha": "2026-11-30",
+     "cierre": 7344.73,
+     "media": 7344.8,
+     "distancia_pct": -0.0,
+     "tendencia": "Bajista",
+     "destino": "MONETARIO",
+     "bonos_12m_pct": 0.43,
+     "monetario_12m_pct": 2.3,
+     "fecha_orden": "2026-12-01",
+     "aplazada_desde": null
+    },
     {
      "fecha": "2026-10-30",
      "cierre": 7580.07,
@@ -187,18 +199,6 @@
      "monetario_12m_pct": null,
      "fecha_orden": "2025-12-01",
      "aplazada_desde": null
-    },
-    {
-     "fecha": "2025-10-31",
-     "cierre": 6840.2,
-     "media": 6162.09,
-     "distancia_pct": 11.0,
-     "tendencia": "Alcista",
-     "destino": "SP",
-     "bonos_12m_pct": null,
-     "monetario_12m_pct": null,
-     "fecha_orden": "2025-11-03",
-     "aplazada_desde": null
     }
    ],
    "ordenes": [
@@ -214,7 +214,7 @@
     },
     {
      "fecha_orden": "2025-09-02",
-     "destino": "SP",
+     "destino": "MONETARIO",
      "fecha": "2025-08-29"
     },
     {
@@ -286,6 +286,11 @@
      "fecha_orden": "2026-11-02",
      "destino": "SP",
      "fecha": "2026-10-30"
+    },
+    {
+     "fecha_orden": "2026-12-01",
+     "destino": "MONETARIO",
+     "fecha": "2026-11-30"
     }
    ]
   },
@@ -323,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-10",
    "si_hoy_fuera_revision": {
-    "cierre": 7297.49,
-    "media": 7382.41,
-    "distancia_pct": -1.15
+    "cierre": 7344.73,
+    "media": 7387.13,
+    "distancia_pct": -0.57
    },
    "historial": [
     {
@@ -498,7 +503,7 @@
     },
     {
      "fecha_orden": "2025-08-12",
-     "destino": "SP",
+     "destino": "MONETARIO",
      "fecha": "2025-08-11"
     },
     {
@@ -612,9 +617,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 7297.49,
-    "media": 7329.1,
-    "distancia_pct": -0.43
+    "cierre": 7344.73,
+    "media": 7333.82,
+    "distancia_pct": 0.15
    },
    "historial": [
     {
@@ -787,7 +792,7 @@
     },
     {
      "fecha_orden": "2025-08-21",
-     "destino": "SP",
+     "destino": "MONETARIO",
      "fecha": "2025-08-20"
     },
     {
@@ -874,24 +879,24 @@
    "nombre": "iShares US Index Fund (IE), clase S Acc EUR",
    "isin": "IE000N4ZYX28",
    "yahoo": "0P0001XF42.F",
-   "ultimo_valor": 12.039,
-   "fecha": "2026-11-25"
+   "ultimo_valor": 12.24,
+   "fecha": "2026-11-27"
   },
   {
    "clave": "BONOS",
    "nombre": "iShares Global Aggregate 1-5Y Bond Index, cubierto EUR",
    "isin": "IE0004ZP1ND3",
    "yahoo": "0P0001W7AI.F",
-   "ultimo_valor": 10.13,
-   "fecha": "2026-11-25"
+   "ultimo_valor": 10.124,
+   "fecha": "2026-11-27"
   },
   {
    "clave": "MONETARIO",
    "nombre": "AXA IM Euro Liquidity SRI",
    "isin": "FR0000978371",
    "yahoo": "0P00000N5G.F",
-   "ultimo_valor": 49769.1406,
-   "fecha": "2026-11-26"
+   "ultimo_valor": 49783.6016,
+   "fecha": "2026-11-30"
   }
  ],
  "valores_liquidativos": {
@@ -1212,7 +1217,9 @@
    "2026-11-23",
    "2026-11-24",
    "2026-11-25",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-30"
   ],
   "SP": [
    10.121,
@@ -1531,7 +1538,9 @@
    12.192,
    12.05,
    12.039,
-   12.039
+   12.039,
+   12.24,
+   12.24
   ],
   "BONOS": [
    10.017,
@@ -1850,7 +1859,9 @@
    10.118,
    10.12,
    10.13,
-   10.13
+   10.13,
+   10.124,
+   10.124
   ],
   "MONETARIO": [
    48406.50781,
@@ -2168,8 +2179,10 @@
    49744.62891,
    49758.15625,
    49761.48047,
-   49761.48047,
-   49769.14062
+   49764.9375,
+   49769.14062,
+   49769.14062,
+   49783.60156
   ]
  }
 }
