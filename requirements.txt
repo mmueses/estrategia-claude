@@ -625,9 +625,9 @@ pandas==3.1.1 \
     --hash=sha256:f6c63d287fc2eddf698ebd3bd82089aba2dd4f520f6e4f341d28e125644a6137 \
     --hash=sha256:f89fb8e88cc5791995cc076c526eac605adc157b6ac6cc619a33ddd0b8bf5871 \
     --hash=sha256:fdd87cf4d59a3c45f17af6ec965d0bd10b9f15e1b5082d2da11a577439551bcd
-pandas-market-calendars==5.6.1 \
-    --hash=sha256:481056fa8c7630b97d485fc7e1e58b0a19a0916fcbe8734f91a1afec126f49ba \
-    --hash=sha256:72ae3d3da7cc62cccca1a899d957a220b8448bc488bc29d4ee84d7992d380589
+pandas-market-calendars==5.7.0 \
+    --hash=sha256:24ceafd42b6562a73a15783d0838c9011e0f54dab58429430cb29a605987a2c8 \
+    --hash=sha256:f3ba40a0f3073ca69cec2ab4551c236fbe6bbb4d8c541caf55f92df4d9ea29a1
 peewee==4.5.3 \
     --hash=sha256:434576afaf806428a01f84af74c42fde59372c4f6a6eba26d9b5372113344a8a \
     --hash=sha256:4c5db9d2a3c4ae9a5725b229c29af51dbd063193f3a6c03b837974a90e44548c
