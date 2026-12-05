@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-04 10:49 UTC",
+ "generado": "2026-12-05 03:08 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-03",
-  "valor": 7405.98
+  "fecha": "2026-12-04",
+  "valor": 7297.07
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7405.98,
-    "media": 7397.51,
-    "distancia_pct": 0.11
+    "cierre": 7297.07,
+    "media": 7386.62,
+    "distancia_pct": -1.21
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-10",
    "si_hoy_fuera_revision": {
-    "cierre": 7405.98,
-    "media": 7393.26,
-    "distancia_pct": 0.17
+    "cierre": 7297.07,
+    "media": 7382.36,
+    "distancia_pct": -1.16
    },
    "historial": [
     {
@@ -617,9 +617,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 7405.98,
-    "media": 7339.95,
-    "distancia_pct": 0.9
+    "cierre": 7297.07,
+    "media": 7329.06,
+    "distancia_pct": -0.44
    },
    "historial": [
     {
@@ -879,8 +879,8 @@
    "nombre": "iShares US Index Fund (IE), clase S Acc EUR",
    "isin": "IE000N4ZYX28",
    "yahoo": "0P0001XF42.F",
-   "ultimo_valor": 12.52,
-   "fecha": "2026-12-02"
+   "ultimo_valor": 12.558,
+   "fecha": "2026-12-03"
   },
   {
    "clave": "BONOS",
@@ -888,7 +888,7 @@
    "isin": "IE0004ZP1ND3",
    "yahoo": "0P0001W7AI.F",
    "ultimo_valor": 10.104,
-   "fecha": "2026-12-02"
+   "fecha": "2026-12-03"
   },
   {
    "clave": "MONETARIO",
@@ -1546,7 +1546,7 @@
    12.385,
    12.498,
    12.52,
-   12.52
+   12.558
   ],
   "BONOS": [
    10.017,
