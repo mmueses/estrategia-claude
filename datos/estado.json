@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-11 11:11 UTC",
+ "generado": "2026-12-11 21:55 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-10",
-  "valor": 7046.57
+  "fecha": "2026-12-11",
+  "valor": 7066.17
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7046.57,
-    "media": 7361.57,
-    "distancia_pct": -4.28
+    "cierre": 7066.17,
+    "media": 7363.53,
+    "distancia_pct": -4.04
    },
    "historial": [
     {
@@ -304,7 +304,7 @@
     "distancia_pct": -4.22,
     "tendencia": "Bajista",
     "destino": "MONETARIO",
-    "bonos_12m_pct": 0.69,
+    "bonos_12m_pct": 0.74,
     "monetario_12m_pct": 2.31,
     "fecha_orden": "2026-12-11",
     "aplazada_desde": null
@@ -325,12 +325,12 @@
    "destino_texto": "Fondo monetario",
    "cambio": true,
    "fecha_orden": "2026-12-11",
-   "revision_hoy": true,
+   "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7046.57,
-    "media": 7357.31,
-    "distancia_pct": -4.22
+    "cierre": 7066.17,
+    "media": 7385.78,
+    "distancia_pct": -4.33
    },
    "historial": [
     {
@@ -340,7 +340,7 @@
      "distancia_pct": -4.22,
      "tendencia": "Bajista",
      "destino": "MONETARIO",
-     "bonos_12m_pct": 0.69,
+     "bonos_12m_pct": 0.74,
      "monetario_12m_pct": 2.31,
      "fecha_orden": "2026-12-11",
      "aplazada_desde": null
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 7046.57,
-    "media": 7304.01,
-    "distancia_pct": -3.52
+    "cierre": 7066.17,
+    "media": 7305.97,
+    "distancia_pct": -3.28
    },
    "historial": [
     {
@@ -884,16 +884,16 @@
    "nombre": "iShares US Index Fund (IE), clase S Acc EUR",
    "isin": "IE000N4ZYX28",
    "yahoo": "0P0001XF42.F",
-   "ultimo_valor": 12.247,
-   "fecha": "2026-12-09"
+   "ultimo_valor": 12.0,
+   "fecha": "2026-12-10"
   },
   {
    "clave": "BONOS",
    "nombre": "iShares Global Aggregate 1-5Y Bond Index, cubierto EUR",
    "isin": "IE0004ZP1ND3",
    "yahoo": "0P0001W7AI.F",
-   "ultimo_valor": 10.132,
-   "fecha": "2026-12-09"
+   "ultimo_valor": 10.137,
+   "fecha": "2026-12-10"
   },
   {
    "clave": "MONETARIO",
@@ -1561,7 +1561,7 @@
    12.208,
    12.25,
    12.247,
-   12.247
+   12.0
   ],
   "BONOS": [
    10.017,
@@ -1890,7 +1890,7 @@
    10.124,
    10.126,
    10.132,
-   10.132
+   10.137
   ],
   "MONETARIO": [
    48406.50781,
