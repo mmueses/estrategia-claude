@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-12 20:42 UTC",
+ "generado": "2026-12-15 15:45 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-11",
-  "valor": 7066.17
+  "fecha": "2026-12-14",
+  "valor": 6984.58
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7066.17,
-    "media": 7363.53,
-    "distancia_pct": -4.04
+    "cierre": 6984.58,
+    "media": 7355.37,
+    "distancia_pct": -5.04
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7066.17,
-    "media": 7385.78,
-    "distancia_pct": -4.33
+    "cierre": 6984.58,
+    "media": 7377.62,
+    "distancia_pct": -5.33
    },
    "historial": [
     {
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 7066.17,
-    "media": 7305.97,
-    "distancia_pct": -3.28
+    "cierre": 6984.58,
+    "media": 7297.81,
+    "distancia_pct": -4.29
    },
    "historial": [
     {
@@ -884,24 +884,24 @@
    "nombre": "iShares US Index Fund (IE), clase S Acc EUR",
    "isin": "IE000N4ZYX28",
    "yahoo": "0P0001XF42.F",
-   "ultimo_valor": 12.0,
-   "fecha": "2026-12-10"
+   "ultimo_valor": 12.027,
+   "fecha": "2026-12-11"
   },
   {
    "clave": "BONOS",
    "nombre": "iShares Global Aggregate 1-5Y Bond Index, cubierto EUR",
    "isin": "IE0004ZP1ND3",
    "yahoo": "0P0001W7AI.F",
-   "ultimo_valor": 10.137,
-   "fecha": "2026-12-10"
+   "ultimo_valor": 10.145,
+   "fecha": "2026-12-11"
   },
   {
    "clave": "MONETARIO",
    "nombre": "AXA IM Euro Liquidity SRI",
    "isin": "FR0000978371",
    "yahoo": "0P00000N5G.F",
-   "ultimo_valor": 49821.1289,
-   "fecha": "2026-12-10"
+   "ultimo_valor": 49834.5586,
+   "fecha": "2026-12-14"
   }
  ],
  "valores_liquidativos": {
@@ -1232,7 +1232,9 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-14"
   ],
   "SP": [
    10.121,
@@ -1561,7 +1563,9 @@
    12.208,
    12.25,
    12.247,
-   12.0
+   12.0,
+   12.027,
+   12.027
   ],
   "BONOS": [
    10.017,
@@ -1890,7 +1894,9 @@
    10.124,
    10.126,
    10.132,
-   10.137
+   10.137,
+   10.145,
+   10.145
   ],
   "MONETARIO": [
    48406.50781,
@@ -2219,7 +2225,9 @@
    49809.32031,
    49813.60938,
    49817.19922,
-   49821.12891
+   49821.12891,
+   49821.12891,
+   49834.55859
   ]
  }
 }
