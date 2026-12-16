@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-16 01:06 UTC",
+ "generado": "2026-12-16 09:38 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-15",
-  "valor": 6893.46
+  "fecha": "2026-12-14",
+  "valor": 6984.58
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 6893.46,
-    "media": 7346.26,
-    "distancia_pct": -6.16
+    "cierre": 6984.58,
+    "media": 7355.37,
+    "distancia_pct": -5.04
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 6893.46,
-    "media": 7368.51,
-    "distancia_pct": -6.45
+    "cierre": 6984.58,
+    "media": 7377.62,
+    "distancia_pct": -5.33
    },
    "historial": [
     {
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 6893.46,
-    "media": 7288.69,
-    "distancia_pct": -5.42
+    "cierre": 6984.58,
+    "media": 7297.81,
+    "distancia_pct": -4.29
    },
    "historial": [
     {
