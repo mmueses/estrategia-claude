@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-18 11:15 UTC",
+ "generado": "2026-12-19 00:55 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-17",
-  "valor": 7196.6
+  "fecha": "2026-12-18",
+  "valor": 7301.33
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7196.6,
-    "media": 7376.57,
-    "distancia_pct": -2.44
+    "cierre": 7301.33,
+    "media": 7387.05,
+    "distancia_pct": -1.16
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7196.6,
-    "media": 7398.83,
-    "distancia_pct": -2.73
+    "cierre": 7301.33,
+    "media": 7409.3,
+    "distancia_pct": -1.46
    },
    "historial": [
     {
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-21",
    "si_hoy_fuera_revision": {
-    "cierre": 7196.6,
-    "media": 7319.01,
-    "distancia_pct": -1.67
+    "cierre": 7301.33,
+    "media": 7329.48,
+    "distancia_pct": -0.38
    },
    "historial": [
     {
@@ -884,16 +884,16 @@
    "nombre": "iShares US Index Fund (IE), clase S Acc EUR",
    "isin": "IE000N4ZYX28",
    "yahoo": "0P0001XF42.F",
-   "ultimo_valor": 11.978,
-   "fecha": "2026-12-16"
+   "ultimo_valor": 12.35,
+   "fecha": "2026-12-17"
   },
   {
    "clave": "BONOS",
    "nombre": "iShares Global Aggregate 1-5Y Bond Index, cubierto EUR",
    "isin": "IE0004ZP1ND3",
    "yahoo": "0P0001W7AI.F",
-   "ultimo_valor": 10.157,
-   "fecha": "2026-12-16"
+   "ultimo_valor": 10.137,
+   "fecha": "2026-12-17"
   },
   {
    "clave": "MONETARIO",
@@ -1571,7 +1571,7 @@
    11.949,
    11.78,
    11.978,
-   11.978
+   12.35
   ],
   "BONOS": [
    10.017,
@@ -1905,7 +1905,7 @@
    10.153,
    10.159,
    10.157,
-   10.157
+   10.137
   ],
   "MONETARIO": [
    48406.50781,
