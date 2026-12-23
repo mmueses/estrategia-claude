@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-23 01:48 UTC",
+ "generado": "2026-12-23 12:15 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-22",
-  "valor": 7318.07
+  "fecha": "2026-12-21",
+  "valor": 7349.16
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7318.07,
-    "media": 7388.72,
-    "distancia_pct": -0.96
+    "cierre": 7349.16,
+    "media": 7391.83,
+    "distancia_pct": -0.58
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7318.07,
-    "media": 7410.97,
-    "distancia_pct": -1.25
+    "cierre": 7349.16,
+    "media": 7414.08,
+    "distancia_pct": -0.88
    },
    "historial": [
     {
@@ -619,12 +619,12 @@
    "destino_texto": "Fondo S&P 500",
    "cambio": true,
    "fecha_orden": "2026-12-22",
-   "revision_hoy": false,
+   "revision_hoy": true,
    "proxima_revision": "2027-01-20",
    "si_hoy_fuera_revision": {
-    "cierre": 7318.07,
-    "media": 7415.42,
-    "distancia_pct": -1.31
+    "cierre": 7349.16,
+    "media": 7334.26,
+    "distancia_pct": 0.2
    },
    "historial": [
     {
