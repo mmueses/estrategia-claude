@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-26 11:38 UTC",
+ "generado": "2026-12-29 04:01 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-24",
-  "valor": 7430.93
+  "fecha": "2026-12-28",
+  "valor": 7418.97
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7430.93,
-    "media": 7400.01,
-    "distancia_pct": 0.42
+    "cierre": 7418.97,
+    "media": 7398.81,
+    "distancia_pct": 0.27
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7430.93,
-    "media": 7422.26,
-    "distancia_pct": 0.12
+    "cierre": 7418.97,
+    "media": 7421.06,
+    "distancia_pct": -0.03
    },
    "historial": [
     {
@@ -599,7 +599,7 @@
     "tendencia": "Alcista",
     "destino": "SP",
     "bonos_12m_pct": 0.61,
-    "monetario_12m_pct": 2.29,
+    "monetario_12m_pct": 2.32,
     "fecha_orden": "2026-12-22",
     "aplazada_desde": null
    },
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-20",
    "si_hoy_fuera_revision": {
-    "cierre": 7430.93,
-    "media": 7426.71,
-    "distancia_pct": 0.06
+    "cierre": 7418.97,
+    "media": 7425.51,
+    "distancia_pct": -0.09
    },
    "historial": [
     {
@@ -635,7 +635,7 @@
      "tendencia": "Alcista",
      "destino": "SP",
      "bonos_12m_pct": 0.61,
-     "monetario_12m_pct": 2.29,
+     "monetario_12m_pct": 2.32,
      "fecha_orden": "2026-12-22",
      "aplazada_desde": null
     },
@@ -905,8 +905,8 @@
    "nombre": "AXA IM Euro Liquidity SRI",
    "isin": "FR0000978371",
    "yahoo": "0P00000N5G.F",
-   "ultimo_valor": 49867.0742,
-   "fecha": "2026-12-23"
+   "ultimo_valor": 49886.832,
+   "fecha": "2026-12-28"
   }
  ],
  "valores_liquidativos": {
@@ -1245,7 +1245,8 @@
    "2026-12-17",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-28"
   ],
   "SP": [
    10.121,
@@ -1582,6 +1583,7 @@
    12.35,
    12.607,
    12.563,
+   12.702,
    12.702
   ],
   "BONOS": [
@@ -1919,6 +1921,7 @@
    10.137,
    10.135,
    10.135,
+   10.133,
    10.133
   ],
   "MONETARIO": [
@@ -2254,9 +2257,10 @@
    49837.78516,
    49840.97656,
    49844.77734,
-   49844.77734,
+   49859.37109,
    49863.32031,
-   49867.07422
+   49867.07422,
+   49886.83203
   ]
  }
 }
