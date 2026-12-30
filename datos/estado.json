@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-29 13:29 UTC",
+ "generado": "2026-12-30 02:17 UTC",
  "ultimo_cierre": {
-  "fecha": "2026-12-28",
-  "valor": 7418.97
+  "fecha": "2026-12-29",
+  "valor": 7393.4
  },
  "tramos": [
   {
@@ -39,9 +39,9 @@
    "revision_hoy": false,
    "proxima_revision": "2026-12-31",
    "si_hoy_fuera_revision": {
-    "cierre": 7418.97,
-    "media": 7398.81,
-    "distancia_pct": 0.27
+    "cierre": 7393.4,
+    "media": 7396.25,
+    "distancia_pct": -0.04
    },
    "historial": [
     {
@@ -328,9 +328,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-11",
    "si_hoy_fuera_revision": {
-    "cierre": 7418.97,
-    "media": 7421.06,
-    "distancia_pct": -0.03
+    "cierre": 7393.4,
+    "media": 7418.51,
+    "distancia_pct": -0.34
    },
    "historial": [
     {
@@ -622,9 +622,9 @@
    "revision_hoy": false,
    "proxima_revision": "2027-01-20",
    "si_hoy_fuera_revision": {
-    "cierre": 7418.97,
-    "media": 7425.51,
-    "distancia_pct": -0.09
+    "cierre": 7393.4,
+    "media": 7422.96,
+    "distancia_pct": -0.4
    },
    "historial": [
     {
@@ -905,8 +905,8 @@
    "nombre": "AXA IM Euro Liquidity SRI",
    "isin": "FR0000978371",
    "yahoo": "0P00000N5G.F",
-   "ultimo_valor": 49886.832,
-   "fecha": "2026-12-28"
+   "ultimo_valor": 49891.2422,
+   "fecha": "2026-12-29"
   }
  ],
  "valores_liquidativos": {
@@ -1246,7 +1246,8 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "SP": [
    10.121,
@@ -1583,6 +1584,7 @@
    12.35,
    12.607,
    12.563,
+   12.702,
    12.702,
    12.702
   ],
@@ -1922,6 +1924,7 @@
    10.135,
    10.135,
    10.133,
+   10.133,
    10.133
   ],
   "MONETARIO": [
@@ -2260,7 +2263,8 @@
    49859.37109,
    49863.32031,
    49867.07422,
-   49886.83203
+   49886.83203,
+   49891.24219
   ]
  }
 }
